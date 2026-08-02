@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="密码口袋 Microsoft Edge 扩展隐私政策">
+  <title>密码口袋隐私政策 | Password Pocket Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --background: #f5f7f3;
+      --surface: #ffffff;
+      --text: #18312a;
+      --secondary: #5f6e68;
+      --line: #dfe6e1;
+      --accent: #236b54;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+      line-height: 1.7;
+    }
+
+    main {
+      width: min(860px, calc(100% - 32px));
+      margin: 48px auto;
+      padding: 48px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      box-shadow: 0 18px 50px rgba(24, 49, 42, 0.07);
+    }
+
+    h1, h2 { line-height: 1.3; }
+    h1 { margin: 0 0 8px; font-size: clamp(30px, 5vw, 44px); }
+    h2 { margin: 36px 0 12px; font-size: 22px; }
+    p, ul { margin: 12px 0; }
+    a { color: var(--accent); }
+    .subtitle, .meta { color: var(--secondary); }
+    .language-divider { margin: 48px 0; border: 0; border-top: 1px solid var(--line); }
+
+    @media (max-width: 640px) {
+      main { margin: 16px auto; padding: 28px 22px; border-radius: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section lang="zh-CN">
+      <h1>密码口袋隐私政策</h1>
+      <p class="subtitle">适用于密码口袋 Microsoft Edge 扩展及其 Windows 本地连接组件</p>
+      <p class="meta">生效日期：2026 年 8 月 2 日</p>
+
+      <h2>1. 扩展用途</h2>
+      <p>密码口袋扩展用于连接用户本机安装的密码口袋 Windows 应用。在用户主动选择账户后，扩展从已解锁的本地密码库取得与当前 HTTPS 网站匹配的账号和密码，并将其填入该网站的登录表单。</p>
+
+      <h2>2. 处理的数据</h2>
+      <p>为实现上述功能，扩展可能临时访问和处理：</p>
+      <ul>
+        <li>当前 HTTPS 网站的来源地址，用于匹配适用的密码库条目；</li>
+        <li>用户保存在本地密码库中的条目名称、用户名或电子邮箱、网站地址和密码；</li>
+        <li>登录页面中用户名和密码输入框的必要结构信息，用于识别输入框并完成填充。</li>
+      </ul>
+
+      <h2>3. 数据如何使用</h2>
+      <p>这些数据仅用于查找匹配账户、向用户显示可选账户以及填充用户明确选择的账户。扩展不会将用户数据用于广告、分析、画像、信用评估或与自动填充无关的用途。</p>
+
+      <h2>4. 本地处理与存储</h2>
+      <p>密码库由密码口袋 Windows 应用保存在用户设备上。扩展通过浏览器的本地消息机制与本机连接组件通信，不会把密码库、账号、密码或浏览记录上传至密码口袋开发者运营的服务器。扩展不会持久保存取得的密码；相关数据仅在完成用户请求所需的时间内临时处理。</p>
+
+      <h2>5. 数据披露</h2>
+      <p>密码口袋不会出售用户数据，也不会向广告商、数据经纪商或分析服务提供用户数据。只有在用户明确选择填充时，所选账号和密码才会被写入用户当前打开的目标网站。目标网站对收到的数据所进行的后续处理受该网站自身隐私政策约束。</p>
+
+      <h2>6. 权限用途</h2>
+      <ul>
+        <li><strong>activeTab：</strong>识别用户当前操作的 HTTPS 标签页，避免向后台标签页填充。</li>
+        <li><strong>alarms：</strong>以低频率检查本地连接状态。</li>
+        <li><strong>nativeMessaging：</strong>与本机安装的密码口袋连接组件通信。</li>
+        <li><strong>scripting：</strong>运行扩展包内随附的登录框识别和填充代码；扩展不执行远程代码。</li>
+        <li><strong>HTTPS 网站访问权限：</strong>识别登录输入框、匹配当前网站并填充用户选择的账户。扩展不访问 HTTP 页面。</li>
+      </ul>
+
+      <h2>7. 用户控制</h2>
+      <p>用户可以随时在密码口袋 Windows 应用中关闭浏览器自动填充、锁定密码库、修改或删除密码库条目，也可以在 Microsoft Edge 中停用或卸载扩展。停用或卸载扩展后，扩展将无法继续访问网页或与本机连接组件通信。</p>
+
+      <h2>8. 安全</h2>
+      <p>扩展仅对 HTTPS 页面提供填充，并通过受浏览器限制的本地消息机制连接密码口袋 Windows 应用。用户应妥善保护主口令、设备和本地密码库文件。</p>
+
+      <h2>9. 政策更新</h2>
+      <p>如果扩展的数据处理方式发生变化，本政策将同步更新，并在本页面标明新的生效日期。</p>
+
+      <h2>10. 联系我们</h2>
+      <p>如对本隐私政策有疑问，请联系：<a href="mailto:pkpkpppkkk@126.com">pkpkpppkkk@126.com</a></p>
+    </section>
+
+    <hr class="language-divider">
+
+    <section lang="en">
+      <h1>Password Pocket Privacy Policy</h1>
+      <p class="subtitle">For the Password Pocket Microsoft Edge extension and its local Windows connection component</p>
+      <p class="meta">Effective date: August 2, 2026</p>
+
+      <h2>1. Purpose</h2>
+      <p>Password Pocket connects Microsoft Edge with the Password Pocket for Windows application installed on the user's device. After the user selects an account, the extension obtains credentials matching the current HTTPS website from the user's unlocked local vault and fills them into that website's sign-in form.</p>
+
+      <h2>2. Data Handled</h2>
+      <p>To provide this functionality, the extension may temporarily access and process:</p>
+      <ul>
+        <li>The origin of the current HTTPS website, to find applicable vault entries;</li>
+        <li>Entry names, usernames or email addresses, website addresses, and passwords stored by the user in the local vault; and</li>
+        <li>The minimum structural information needed to identify username and password fields on a sign-in page.</li>
+      </ul>
+
+      <h2>3. How Data Is Used</h2>
+      <p>This data is used only to find matching accounts, show the user available accounts, and fill the account explicitly selected by the user. It is not used for advertising, analytics, profiling, creditworthiness, or any purpose unrelated to autofill.</p>
+
+      <h2>4. Local Processing and Storage</h2>
+      <p>The vault is stored on the user's device by Password Pocket for Windows. The extension communicates with a local companion component through the browser's native messaging mechanism. Password Pocket does not upload the vault, usernames, passwords, or browsing history to servers operated by the developer. The extension does not persist retrieved passwords; related data is handled temporarily only for as long as needed to complete the user's request.</p>
+
+      <h2>5. Disclosure</h2>
+      <p>Password Pocket does not sell user data or provide it to advertisers, data brokers, or analytics services. Only when the user explicitly requests filling are the selected username and password written into the target website currently open by the user. Any subsequent processing by that website is governed by the website's own privacy policy.</p>
+
+      <h2>6. Permissions</h2>
+      <ul>
+        <li><strong>activeTab:</strong> Identifies the HTTPS tab the user is acting on and prevents filling a background tab.</li>
+        <li><strong>alarms:</strong> Performs a low-frequency check of the local connection status.</li>
+        <li><strong>nativeMessaging:</strong> Communicates with the locally installed Password Pocket companion component.</li>
+        <li><strong>scripting:</strong> Runs the sign-in field detection and filling code included in the extension package. No remote code is executed.</li>
+        <li><strong>HTTPS host access:</strong> Detects sign-in fields, matches the current website, and fills the account selected by the user. HTTP pages are not accessed.</li>
+      </ul>
+
+      <h2>7. User Controls</h2>
+      <p>Users can turn off browser autofill in Password Pocket for Windows, lock the vault, modify or delete vault entries, or disable or remove the extension in Microsoft Edge at any time. After the extension is disabled or removed, it can no longer access webpages or communicate with the local companion component.</p>
+
+      <h2>8. Security</h2>
+      <p>The extension provides filling only on HTTPS pages and connects to Password Pocket for Windows through the browser-restricted native messaging mechanism. Users should protect their master password, device, and local vault file.</p>
+
+      <h2>9. Changes</h2>
+      <p>If the extension's data practices change, this policy will be updated and a new effective date will be shown on this page.</p>
+
+      <h2>10. Contact</h2>
+      <p>For questions about this privacy policy, contact <a href="mailto:pkpkpppkkk@126.com">pkpkpppkkk@126.com</a>.</p>
+    </section>
+  </main>
+</body>
+</html>
